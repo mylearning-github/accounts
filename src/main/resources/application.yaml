@@ -6,9 +6,3 @@ spring:
       - dev
   config:
     import: "optional:configserver:http://localhost:8500"
-management:
-  endpoints:
-    web:
-      exposure:
-        include:
-          - "*"
