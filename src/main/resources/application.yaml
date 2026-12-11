@@ -1,8 +1,9 @@
+server:
+  port: 8081
+
 spring:
   application:
     name: accounts
-server:
-    port: 8081
   datasource:
     url: jdbc:mysql://localhost:3306/bank_project
     username: root
